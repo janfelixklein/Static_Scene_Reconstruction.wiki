@@ -16,8 +16,12 @@
 `~scan_topic` -  (string, default: "/scan"), topic on which laser messages are streamed  
 
 * Input topics:  
-`\odom` ([nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)) - required if parameter `~subscribe_depth` or `~subscribe_stereo` is true and `~odom_frame_id` is not set  
-`\scan`  ([sensor_msgs/LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html)) -  if parameter `~subscribe_scan` is set to true  
+`odom` ([nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)) - required if parameter `~subscribe_depth` or `~subscribe_stereo` is true and `~odom_frame_id` is not set  
+`rgb/image` ([sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)) - RGB/Mono image. Should be rectified when `~subscribe_depth` is true  
+`rgb/camera_info` ([sensor_msgs/CameraInfo](http://docs.ros.org/api/sensor_msgs/html/msg/CameraInfo.html)) - RGB camera metadata  
+`depth/image` ([sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)) - Registered depth image 
+`scan`  ([sensor_msgs/LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html)) -  Laser scan stream  
+    
 
 `\tf`
 
